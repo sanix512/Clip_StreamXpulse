@@ -32,8 +32,6 @@ Catch every highlight. StreamXpulse lets creators and their communities grab cli
 
 ---
 ### 📬 Let's Talk
-
-### 📬 Let's Talk
 Have a query, suggestion, or found a bug? We’d love to hear from you. 
 Drop us a mail at: [![Email](https://img.shields.io/badge/Email-streamxpulse@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:streamxpulse@gmail.com)
 
