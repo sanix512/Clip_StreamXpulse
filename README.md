@@ -1,4 +1,4 @@
-# [StreamXpulse](https://clip.streamxpulse.in/)
+# [Clip.streamXpulse](https://clip.streamxpulse.in/)
 
 [![Status](https://img.shields.io/badge/Status-Active-brightgreen.svg)](https://clip.streamxpulse.in/)
 [![Integration](https://img.shields.io/badge/Integration-YouTube-red.svg)](https://clip.streamxpulse.in/)
