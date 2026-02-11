@@ -1,10 +1,9 @@
 # [StreamXpulse](https://clip.streamxpulse.in/)
 
-![Status](https://img.shields.io/badge/Status-Active-brightgreen.svg)
-![Integration](https://img.shields.io/badge/Integration-YouTube-red.svg)
-![Integration](https://img.shields.io/badge/Integration-Nightbot-3bb3e3.svg)
-![Integration](https://img.shields.io/badge/Integration-Discord-7289DA.svg)
-
+[![Status](https://img.shields.io/badge/Status-Active-brightgreen.svg)](https://clip.streamxpulse.in/)
+[![Integration](https://img.shields.io/badge/Integration-YouTube-red.svg)](https://clip.streamxpulse.in/)
+[![Integration](https://img.shields.io/badge/Integration-Nightbot-3bb3e3.svg)](https://clip.streamxpulse.in/)
+[![Integration](https://img.shields.io/badge/Integration-Discord-7289DA.svg)](https://clip.streamxpulse.in/)
 
 
 Catch every highlight. StreamXpulse lets creators and their communities grab clips from live streams the second they happen. No more scrolling through hours of VODs.
